@@ -4,7 +4,7 @@ MELICIA PARKER / GRAPHICS DESIGN PORTFOLIO
 
 # The Visual *Canvas.*
 
-I’m Melicia Parker. In my portfolio, I explain my design choices and show how I used colour, typography and composition in my coursework.
+I am Melicia Parker. My portfolio presents six projects from Introduction to Graphics Design and explains the design choices behind them.
 
 [Explore my portfolio →](principles.html) [View my coursework →](artefacts.html)
 
@@ -26,17 +26,17 @@ THE PURPOSE
 
 ### What is graphic design?
 
-Graphic design uses type, images, colour and layout to communicate a message. Whether I’m making a poster or building a presentation, I start by asking who will see it and what they need to understand.
+Graphic design combines typography, images, colour and layout to communicate with an audience. In an instructional presentation, for example, headings and spacing help learners distinguish the main idea from supporting details.
 
-### Why I made this portfolio
+### My portfolio rationale
 
-I made this portfolio for Introduction to Graphics Design. Putting my coursework alongside the theory helped me see where I used ideas like contrast and hierarchy and where I could make a layout clearer.
+My aim is to connect the concepts I studied with the decisions visible in my coursework. Comparing the projects with the course examples helps me explain how contrast directs attention, how hierarchy organises information and how file formats affect presentation.
 
 THE NOTEBOOK
 
 ## What I studied *in this course.*
 
-Browse my notes, examples and reflections.
+Each topic includes examples from the course or my coursework.
 
 ### Using creative work responsibly
 
@@ -64,7 +64,7 @@ Browse my notes, examples and reflections.
 
 ## What my portfolio demonstrates
 
-The table shows where I apply each part of the course, from checking licences to choosing an export format.
+The table connects the course topics to examples and decisions in my portfolio.
 
 | Learning area         | Evidence in this portfolio                                                                           |
 |-----------------------|------------------------------------------------------------------------------------------------------|
@@ -75,14 +75,14 @@ The table shows where I apply each part of the course, from checking licences to
 | Digital production    | Raster/vector comparison, resolution, compression and export decisions.                              |
 | Practical application | [Six coursework projects](artefacts.html) with notes on the tools I used and the skills I practised. |
 
-## How I work from brief to finished design
+## From brief to finished design
 
-1.  **Understand the brief.** I work out who the design is for, what it needs to say and how people will see it.
-2.  **Research responsibly.** I collect references and record the creator, source and licence for any material I plan to use.
-3.  **Explore ideas.** I sketch several layouts and try different ways to align the text and images and draw attention to the main idea.
-4.  **Develop the artwork.** I choose tools that suit the project and organise my layers and files so I can revise them later.
-5.  **Evaluate and revise.** I check the content, contrast and reading order at the size people will actually see.
-6.  **Export and reflect.** I save the editable file, export a version for viewing and make a note of what I would improve.
+1.  **Understand the brief.** Identify the audience, the message and where the work will appear.
+2.  **Research responsibly.** Record the creator, source and licence terms for any material under consideration.
+3.  **Explore ideas.** Compare layouts for alignment, reading order and emphasis.
+4.  **Develop the artwork.** Choose tools suited to the project and organise editable files for revision.
+5.  **Evaluate and revise.** Check accuracy, contrast and reading order at the intended size.
+6.  **Export and reflect.** Keep an editable copy, export a version for the intended audience and identify improvements.
 
 THE LEARNING JOURNEY
 
@@ -98,7 +98,7 @@ Find out when a design needs permission or a licence.
 
 # Copyright in *Jamaica.*
 
-Before I use someone else’s image, illustration or font, I check what I’m allowed to do with it.
+Copyright affects the images, illustrations and fonts designers can use in work intended for public display. It also helps protect original work that designers create.
 
 ![Paper sculpture protected by a glass dome, representing creative rights.](assets/banners/copyright.png)
 
@@ -114,7 +114,7 @@ Protection is generally automatic for qualifying works, even if they appear onli
 
 ## Why copyright matters to my design work
 
-I check who owns an asset and read the licence before I use it. If the use requires permission, I get it and include any credit the creator or licence requires.
+For my portfolio, responsible use means identifying the rights holder, checking which uses the licence allows and seeking permission when required. Attribution identifies the source, but it does not replace permission.
 
 ## Applying it in practice
 
@@ -167,15 +167,15 @@ The duration of protection depends on the category of work, authorship and appli
 
 ## Attribution example
 
-A credit can follow this format. **Creator — Title — Source link — Licence — Changes made**. I use the actual source details and check the licence before publishing.
+An attribution can list the **creator, title, source link, licence and any changes made**. The exact requirements depend on the licence.
 
 Official resources for checking the law: [Jamaica Intellectual Property Office](https://www.jipo.gov.jm/) and [WIPO Lex: Jamaica](https://www.wipo.int/wipolex/en/legislation/members/profile/JM).
 
 ## Applying copyright to my portfolio
 
-When I combine images in Photopea, each source photograph can still have its own copyright. I check whether my permission covers editing, including removing backgrounds or adding effects, and publishing the finished composition.
+My Photopea compositions illustrate why source rights matter. Each photograph in a composite can retain its own copyright. A licence for a source image should be checked for conditions on editing and displaying the finished composition online.
 
-I keep a record of the creator, source, licence or permission and required credit for each external asset. A public portfolio needs permission that covers public sharing when the material requires it.
+For material considered for my portfolio, I would record the creator, source, licence or permission terms and any credit required. If the proposed use needs permission and the terms are unclear, I would seek clarification or choose a suitable alternative.
 
 [Previous page **← Home**](index.html) [Next page **Design Principles →**](principles.html)
 
@@ -187,7 +187,7 @@ See how I arrange elements to guide the eye.
 
 # The principles *behind my work.*
 
-When I arrange a page or an illustration, I decide what should catch the eye first and what should sit together.
+Design principles explain how the arrangement of elements affects what viewers notice first, which items they group together and how they move through a composition.
 
 ![Balanced paper shapes, repeated circles and aligned cards.](assets/banners/principles.png)
 
@@ -199,13 +199,13 @@ Visual example: Two equally sized circles balanced across a central axis
 
 Balance is the distribution of visual weight. Size, colour, value, texture and position can make an element feel heavier or lighter. Symmetrical balance mirrors visual weight across an axis. Asymmetrical balance uses different elements to achieve a similar sense of stability. Radial balance arranges elements around a centre.
 
-I balance images with text in my two-column layouts. In Girl and House, I placed the figure and building in different parts of the scene to create asymmetrical balance.
+In my Girl and House composition, the foreground figure and the house carry visual weight in different parts of the scene, creating asymmetrical balance.
 
 Visual example: Light large type against dark background contrasts with small dark type
 
 ### Contrast
 
-Contrast is a noticeable difference between elements, such as light and dark, large and small, thick and thin, or smooth and textured. It separates information and creates emphasis. I save the strongest contrast for the details that should stand out first.
+Contrast is a noticeable difference between elements, such as light and dark, large and small, thick and thin, or smooth and textured. It separates information and creates emphasis. Stronger contrast can draw attention to the most important detail.
 
 The bright fruit in my Basket of Fruits composition stands out against its dark background. My portfolio uses dark text on cream to make explanations readable.
 
@@ -215,7 +215,7 @@ Visual example: Three horizontal bars share one left edge
 
 Alignment places elements along a shared edge, centre or baseline. A grid can carry those lines across several columns and make items look related even when they are far apart.
 
-My headings and paragraphs share a left edge. Aligning the image and explanation within an artefact card makes each project easier to scan.
+The headings and paragraphs in my portfolio share a left edge, giving readers a consistent place to start each line.
 
 Visual example: Four repeated terracotta circles establish a rhythm
 
@@ -265,7 +265,7 @@ Visual example: A curved path and progressively positioned circles guide the eye
 
 Movement is the route a viewer's eye follows through a composition. Lines, curves, diagonals, repeated shapes and directional cues can lead attention. These cues can guide the eye through a still image.
 
-I use the order of headings, examples and page buttons to guide a viewer from an idea to its application.
+In my portfolio, section headings and illustrations guide the eye down the page from definitions to examples.
 
 Visual example: Alternating short green and tall terracotta bars establish a rhythm.
 
@@ -341,7 +341,7 @@ Gestalt principles describe how viewers perceive groups and whole forms. They he
 
 A grid is an underlying structure for aligning and spacing content. I use columns for comparisons and a single reading column when explanations need more room. A modular grid divides the page into rows and columns. A baseline grid aligns lines of type. These structures support consistency without requiring every page to have identical content.
 
-The rule of thirds divides a composition into three rows and three columns. Positioning a subject near an intersection can create an off-centre focal point. I use it as a starting point when deciding where to place a subject.
+The rule of thirds divides a composition into three rows and three columns. Positioning a subject near an intersection can create an off-centre focal point. The grid provides a starting point for comparing possible placements.
 
 Reading: [Graphic Design and Print Production Fundamentals, sections 3.3 and 3.4.](bibliography.html#design-textbook)
 
@@ -355,7 +355,7 @@ Get to know line, shape, texture, space, form and value.
 
 # The elements *of design.*
 
-Line, shape and colour are some of the elements I work with. This page shows what each element does and where it appears in my coursework.
+Design elements are the visible components of a composition. My coursework illustrates how features such as line, shape, texture and value affect what a viewer sees.
 
 ![Sphere, cube, flat shapes, wire and textured paper.](assets/banners/elements.png)
 
@@ -365,13 +365,13 @@ Visual example: A zigzag line changes direction
 
 ### Line
 
-A line can be straight, curved, diagonal, continuous or broken. Thickness affects how much attention a line draws, and its direction can suggest movement. I can also use a line to outline a subject or separate information. In my House with Lines artefact, bold outlines define the roof, walls, windows and door.
+A line can be straight, curved, diagonal, continuous or broken. Thickness affects how much attention a line draws, and its direction can suggest movement. Lines can also define boundaries or separate information. In my House with Lines artefact, bold outlines define the roof, walls, windows and door.
 
 Visual example: A square circle and triangle show geometric shapes
 
 ### Shape
 
-A shape is a flat, enclosed area. Circles, triangles and rectangles are geometric shapes. Organic shapes are usually irregular and often resemble natural forms. Shapes can be outlined or filled. My house drawing combines geometric building shapes with more organic shrubs.
+A shape is a two-dimensional area defined by a boundary or a change in colour, value or texture. Circles, triangles and rectangles are geometric shapes. Organic shapes are usually irregular and often resemble natural forms. Shapes can be outlined or filled. My house drawing combines geometric building shapes with more organic shrubs.
 
 Visual example: Repeated short marks create a textured surface
 
@@ -389,7 +389,7 @@ Visual example: A shaded circle suggests a three-dimensional sphere
 
 ### Form
 
-Form has or suggests height, width and depth. Light, shadow, perspective and changes in value can make a two-dimensional image appear solid. Highlights and shadows give the fruit in my basket composition volume. In my house drawing, the walls and windows are flat shapes.
+Form has or suggests height, width and depth. Light, shadow, perspective and changes in value can make a two-dimensional image appear solid. Highlights and shadows make the fruit in my basket composition appear three-dimensional. In my house drawing, the walls and windows are flat shapes.
 
 Visual example: Five rectangles progress from dark to light
 
@@ -419,7 +419,7 @@ Visual example: Serif and sans-serif letterforms show different typographic char
 
 Typography is the design and arrangement of text. Typeface, weight, size, alignment and spacing influence the personality and clarity of a message.
 
-**In practice:** I use serif headings to give the pages a consistent look and simpler type for longer passages.
+**In practice:** I use serif headings to distinguish section titles from the body text.
 
 ## Understanding the distinctions
 
@@ -473,7 +473,7 @@ See how I choose palettes and check contrast.
 
 # Colour with *intention.*
 
-I use colour to set the mood, guide attention and keep text readable.
+Colour relationships influence the mood and emphasis of a design. Readability also depends on the contrast between text and its background.
 
 ![Paint swatches, pigments and coordinated colour cards.](assets/banners/colour.png)
 
@@ -483,7 +483,7 @@ A traditional twelve-hue colour wheel.
 
 A colour wheel arranges hues in a circle to show their relationships. Red, yellow and blue are the primaries in the traditional artist’s RYB model. Mixing pairs of primaries gives the secondary colours orange, green and violet. Mixing a primary with its neighbouring secondary gives a tertiary hue.
 
-Screens mix red, green and blue light (RGB). Process printing commonly uses cyan, magenta, yellow and black inks (CMYK). I use the RYB wheel here to illustrate traditional colour relationships.
+Screens mix red, green and blue light (RGB). Process printing commonly uses cyan, magenta, yellow and black inks (CMYK). The RYB wheel shown here illustrates traditional relationships among artists’ colours.
 
 ### Warm and cool
 
@@ -503,7 +503,7 @@ Three hues spaced approximately evenly around a wheel create variety. A dominant
 
 ## How I check for clear colour choices
 
-I check that text stands out against its background and add a label or shape when colour marks something important.
+Light–dark contrast helps readers distinguish text from its background. A label or symbol can reinforce information conveyed by colour.
 
 ## Hue, saturation, value, tints, shades and tones
 
@@ -538,11 +538,11 @@ Try variations of a single hue for a monochromatic palette, neighbouring hues fo
 
 WCAG Level AA generally calls for a contrast ratio of at least **4.5:1 for normal text** and **3:1 for large-scale text**. Large-scale text means at least 18 point, or at least 14 point bold. Applicable non-text controls and meaningful graphics commonly require 3:1 contrast against adjacent colours. Specific exceptions and conditions apply.
 
-I pair colour with a label, symbol or pattern when it signals an error, category or status. I check contrast on the actual foreground and background colours, including hover and focus states. [Source: MDN Web Docs, Color contrast.](bibliography.html#mdn-contrast)
+Assess contrast using the colours viewers will see, including the colours shown when controls have hover or keyboard focus. For example, an error message can use an icon and a short explanation alongside a red outline. [Source: MDN Web Docs, Color contrast.](bibliography.html#mdn-contrast)
 
 ## Colour decisions in my portfolio
 
-I use cream as a quiet background, dark green for text and navigation, and terracotta for accents. Sage, peach, lilac and muted gold set the illustrated cards apart. I repeat the palette across the site and use type size and spacing to show what to read first. The navigation underlines the current page so it’s easy to identify without relying on colour.
+I chose cream for the background and dark green for text and navigation to create light–dark contrast. Terracotta highlights selected details, while sage, peach, lilac and muted gold distinguish the illustrated cards. The underline in the navigation gives the current page a cue beyond colour.
 
 ## Primary, secondary and tertiary colours
 
@@ -565,7 +565,7 @@ These names describe a traditional teaching model. Actual pigment mixtures vary,
 
 ## Colour perception and context
 
-Colour is experienced through the interaction of a light source, an object or display, and an observer. A swatch can appear different beside a dark colour than beside a light one. Screen settings, paper, ink and viewing light also affect the result. I check how the palette looks in the finished design.
+Colour is experienced through the interaction of a light source, an object or display, and an observer. A swatch can appear different beside a dark colour than beside a light one. Screen settings, paper, ink and viewing light also affect the result. A palette is best evaluated under the conditions in which the finished work will be seen.
 
 Colour associations are not universal rules. Red may suggest urgency in one setting and celebration in another. Blue can feel calm or distant depending on how it is used. I consider the message and audience before relying on an association.
 
@@ -575,7 +575,7 @@ Reading: [Graphic Design and Print Production Fundamentals, section 4.2.](biblio
 
 In my [Basket of Fruits](artefacts.html#basket-of-fruits) composition, brighter fruit colours contrast with a dark background, strengthening the focal area. In [House with Lines](artefacts.html#house-with-lines), the yellow door contrasts with the blue roof and windows. In [Girl and House](artefacts.html#girl-and-house), the darker green-grey surroundings help establish an atmospheric scene.
 
-In each project, I look at how the brightest and darkest areas guide attention through the scene.
+These examples show how a change in value can make a subject stand out or help establish the mood of a scene.
 
 [Previous page **← Design Elements**](elements.html) [Next page **Raster & Vector →**](raster-vector.html)
 
@@ -587,7 +587,7 @@ Compare raster and vector graphics.
 
 # Pixels or *paths?*
 
-I choose a format based on what I’m making, how I’ll edit it and how large it needs to appear.
+The choice between raster and vector depends on the kind of artwork, the editing it requires and its intended display size.
 
 ![Stepped block arch beside a smooth continuous arch.](assets/banners/raster-vector.png)
 
@@ -595,7 +595,7 @@ Visual example: An enlarged low-resolution raster house showing visible pixels
 
 ### Raster graphics
 
-Raster images contain a grid of pixels. When I enlarge a raster image past its original pixel dimensions, it can look blocky or blurred. Photos and digital paintings are common examples. JPEG, PNG and GIF all store raster images.
+Raster images contain a grid of pixels. Enlarging a raster image can reveal individual pixels or soften edges, depending on how the image is resampled. Photos and digital paintings are common examples. JPEG, PNG and GIF all store raster images.
 
 Visual example: A vector house formed from smooth geometric paths
 
@@ -617,9 +617,9 @@ The enlarged raster illustration shows visible pixels, while the vector illustra
 
 ## Resolution, PPI and DPI
 
-A raster image's pixel dimensions describe its actual pixel grid. PPI means pixels per inch and tells me how densely the image pixels will be placed in a print. DPI measures the dots a printer puts into an inch.
+A raster image's pixel dimensions describe its actual pixel grid. PPI means pixels per inch and describes how densely the image pixels are placed at a given print size. DPI measures the dots a printer puts into an inch.
 
-For example, a 2400 × 3000 pixel image placed at 300 pixels per inch has a nominal print size of 8 × 10 inches. I divide each pixel dimension by the PPI to find the print size. The resolution I need depends on the printer and how close someone will be when viewing the print. Changing the PPI label without adding pixels does not create new image detail.
+For example, a 2400 × 3000 pixel image placed at 300 pixels per inch has a nominal print size of 8 × 10 inches. Divide each pixel dimension by the PPI to find the corresponding print dimension in inches. Suitable resolution depends on the printer and viewing distance. Changing the PPI label without adding pixels does not create new image detail.
 
 ## Choosing an export format
 
@@ -636,27 +636,27 @@ For example, a 2400 × 3000 pixel image placed at 300 pixels per inch has a nomi
 
 ## Lossy and lossless compression
 
-**Lossy compression** discards some information to reduce file size. It can work well for photographs, though stronger compression can leave visible marks or soften details. **Lossless compression** reduces file size without discarding the encoded image data. I consider what’s in the image, its dimensions and where it will be used before choosing compression settings.
+**Lossy compression** discards some information to reduce file size. It can work well for photographs, though stronger compression can leave visible marks or soften details. **Lossless compression** reduces file size without discarding the encoded image data. Suitable compression settings depend on the subject, image dimensions and intended use.
 
 ## Rasterisation and tracing
 
-Rasterisation converts vector content into pixels at a chosen resolution. Once I export to pixels, sharpness depends on the exported resolution. I keep the editable vector file so I can resize it and export a fresh copy later.
+Rasterisation converts vector content into pixels at a chosen resolution. Once the image is rasterised, its pixel dimensions limit how far it can be enlarged before it loses sharpness. An editable vector source can be resized and exported again at a different resolution.
 
 Tracing creates paths from a raster reference, either manually or automatically. It can simplify a drawing into editable shapes, but it does not perfectly recover every original detail. A photo embedded in an SVG still uses pixels.
 
 ## Preparing graphics for presentation
 
-1.  I keep the source file with its editable layers, paths or slides.
+1.  Keep an editable source file with its layers, paths or slides.
 2.  Export a preview appropriate to the work: for example, SVG or PNG for a logo preview, JPEG for a photograph, and a playable or linked format for animation.
 3.  Check the exported file at its final display size, including transparency, colour and readable text.
 4.  Use descriptive file names and retain a source-file link when the assignment needs evidence of process or interactivity.
-5.  I test the links and check that viewers have permission to open them.
+5.  Test links and verify that the intended audience can open the files.
 
 ## My editable files and website previews
 
-I show my Microsoft Paint house and Photopea compositions as PNGs so they open in a browser. The PNG keeps the exported pixels. I keep the layered Photopea work separately in an editable format such as PSD.
+I present my Microsoft Paint illustration and Photopea compositions as PNGs so viewers can open them in a browser. PNG preserves the exported pixels with lossless compression. An editable format such as PSD can preserve layers for later changes.
 
-A logo built entirely from vector paths can be resized for different uses without pixelation. When I receive an SVG or PDF, I check which parts are paths and which are embedded images before enlarging the artwork.
+A logo built entirely from vector paths can be resized for different uses without pixelation. Before enlarging artwork in an SVG or PDF, check which parts are vector paths and which are embedded raster images.
 
 [Previous page **← Colour Theory**](color.html) [Next page **Artefacts →**](artefacts.html)
 
@@ -678,7 +678,7 @@ THE PRACTICE
 
 Six coursework artefacts
 
-I’ve included the tools I used and a few design choices from each project.
+Each card identifies the software, the tools relevant to the work and the skills demonstrated.
 
 [![House illustration with a blue roof, pale yellow walls, blue windows, a yellow door and green shrubs.](./assets/Melicia%20house%20Intro%20to%20graphics%20activity%201.png)](./assets/Melicia%20house%20Intro%20to%20graphics%20activity%201.png)
 
@@ -690,7 +690,7 @@ Original artefact
 
 **Software:** Microsoft Paint
 
-I used the Line and Shape tools to draw the roof, walls, windows and door, then used Fill with Color for solid areas. Repeating the windows gave the house a pattern, and the yellow door stands out against the pale walls.
+The Line and Shape tools define the house, and Fill with Color provides solid areas of colour. Repeated windows demonstrate geometric construction, while the yellow door creates emphasis.
 
 [View full-size image →](./assets/Melicia%20house%20Intro%20to%20graphics%20activity%201.png)
 
@@ -704,7 +704,7 @@ Original presentation available
 
 **Software:** Microsoft PowerPoint
 
-I created IT Device Detective as a 24-slide lesson on input and output devices for Grade 8. I used consistent layouts and text boxes to organise each activity, then added hyperlinks and action buttons so students could move through the lesson and get quiz feedback.
+My 24-slide IT Device Detective lesson introduces input and output devices to Grade 8 learners. Slide layouts and text boxes establish a reading order, while hyperlinks and action buttons support navigation and quiz feedback.
 
 [View the presentation →](#presentation-viewer)
 
@@ -720,7 +720,7 @@ Original artefact
 
 **Software:** Photopea
 
-I used selections, masks and transforms in Photopea to place the fruit, basket and table in one scene. Overlapping the fruit helped suggest depth, and the dark wallpaper makes the brighter fruit stand out.
+This composite demonstrates selection, masking and transformation in Photopea. Overlapping fruit suggests depth, and the dark wallpaper draws attention to the brighter fruit.
 
 [View full-size image →](./assets/Final%20Basket%20of%20Fruit%20Artifact.png)
 
@@ -734,7 +734,7 @@ Original artefact
 
 **Software:** Photopea
 
-In Photopea, I used selections and masks to combine the girl, house, sky and plants. I resized the figure so she appears closer to the viewer and adjusted the colours to give the scene a green-grey atmosphere.
+Selection, masking and transform tools are relevant to this Photopea composite. The larger foreground figure and the smaller house suggest depth, while the green-grey palette gives the scene a consistent mood.
 
 [View full-size image →](./assets/Girl%20and%20the%20House%20Artifact.png)
 
@@ -748,7 +748,7 @@ Original artefact
 
 **Software:** Photopea
 
-I used Photopea’s shape, brush and selection tools to simplify the portrait and refine its outlines. I kept the lines bold and used strong colour contrast to draw attention to the face.
+The portrait illustrates stylisation with Photopea’s shape, brush and selection tools. Bold contours and contrasting colours focus attention on the face.
 
 [View full-size image →](./assets/Cartoon%20Graphics%20final.png)
 
@@ -762,7 +762,7 @@ Original artefact
 
 **Software:** Photopea
 
-I used Photopea’s Type tool, size and colour settings, and layer positioning to organise my business card around the portrait. I made the institution name prominent, aligned the contact details and repeated navy and gold across the type and graphics.
+My business card demonstrates Photopea’s Type tool, font size and colour settings, and layer positioning. The prominent institution name and aligned contact details establish a clear reading order.
 
 [View full-size image →](./assets/business-card.png)
 
@@ -826,31 +826,33 @@ November 30, 2026
 
 ## About me
 
-I’m Melicia Parker, a fourth-year Computer Science major at Mico University College. I put this portfolio together for Introduction to Graphics Design, taught by Ms. Sandy Shaw.
+I am Melicia Parker, a fourth-year Computer Science major at Mico University College. My academic work brings together technical knowledge, creative thinking and problem-solving. Through my studies, I continue to develop my ability to examine ideas, work through challenges and communicate information clearly.
 
-Studying Computer Science has made me pay attention to how people move through information. That carried over into my design choices for this site, especially how I grouped related material and made the navigation consistent.
+I value originality, organisation and attention to detail. When completing an assignment, I consider both the accuracy of the content and how it is presented. I aim to produce work that is clear, well structured and appropriate for its intended audience. This involves making thoughtful decisions, reviewing the result and identifying areas that need improvement.
 
-I worked with different tools across the six projects, from drawing a house in Paint to building an interactive PowerPoint lesson. My portfolio shows the choices I made along the way, including how I used colour to draw attention and type to organise information.
+My graphics design coursework has given me opportunities to apply these priorities visually. Working with images, typography, colour and layout requires me to consider how individual choices affect the overall message. It also allows me to connect the technical aspects of using digital tools with the creative decisions involved in developing a design.
+
+I regard feedback and revision as important parts of learning. I am willing to revisit my work, consider different approaches and make changes that improve its clarity and presentation. As I progress through my studies, I aim to strengthen both my technical and creative skills while maintaining a careful and responsible approach to my academic work.
 
 [Previous page **← Artefacts**](artefacts.html) [Next page **Bibliography →**](bibliography.html)
 
-See the readings and resources I consulted.
+See references and further reading.
 
 ---
 
 08 / ACKNOWLEDGEMENTS
 
-# Sources I *consulted.*
+# References & *further reading.*
 
 ![Plain books, index cards and bookmarks arranged for research.](assets/banners/bibliography.png)
 
 ## References
 
-I used these sources to check my explanations of design concepts, accessibility and image formats. The course handout guided the scope of my portfolio.
+The references below accompany the discussion of design, accessibility and image formats. The course handout sets out the portfolio requirements.
 
-1.  Graphic Communications Open Textbook Collective. (2015). Graphic design and print production fundamentals. BCcampus. <https://opentextbc.ca/graphicdesign/>. Chapters consulted: Alex Hass, [3.2 Visual Elements](https://opentextbc.ca/graphicdesign/chapter/3-2-visual-elements-basic-things-that-can-be-seen/), [3.3 Compositional Principles](https://opentextbc.ca/graphicdesign/chapter/3-3-compositional-principles-strategies-for-arranging-things-better/), and [3.4 Organizational Principles](https://opentextbc.ca/graphicdesign/chapter/3-3-organizational-principles/); Alan Martin, [4.2 Colour Science](https://opentextbc.ca/graphicdesign/chapter/colour-science/).
-2.  MDN Web Docs. (n.d.). Color contrast. Retrieved October 20, 2026, from <https://github.com/mdn/content/blob/main/files/en-us/web/accessibility/guides/understanding_wcag/perceivable/color_contrast/index.md>
-3.  MDN Web Docs. (n.d.). Image file type and format guide. Retrieved October 20, 2026, from <https://github.com/mdn/content/blob/main/files/en-us/web/media/guides/formats/image_types/index.md>
+1.  Graphic Communications Open Textbook Collective. (2015). [Graphic design and print production fundamentals](https://opentextbc.ca/graphicdesign/). BCcampus. Related chapters by Alex Hass include [3.2 Visual Elements](https://opentextbc.ca/graphicdesign/chapter/3-2-visual-elements-basic-things-that-can-be-seen/), [3.3 Compositional Principles](https://opentextbc.ca/graphicdesign/chapter/3-3-compositional-principles-strategies-for-arranging-things-better/), and [3.4 Organizational Principles](https://opentextbc.ca/graphicdesign/chapter/3-3-organizational-principles/). For colour science, see Alan Martin’s [4.2 Colour Science](https://opentextbc.ca/graphicdesign/chapter/colour-science/).
+2.  MDN Web Docs. (n.d.). [Color contrast](https://github.com/mdn/content/blob/main/files/en-us/web/accessibility/guides/understanding_wcag/perceivable/color_contrast/index.md).
+3.  MDN Web Docs. (n.d.). [Image file type and format guide](https://github.com/mdn/content/blob/main/files/en-us/web/media/guides/formats/image_types/index.md).
 4.  Graphics design portfolio. (n.d.). \[Course assignment handout; due November 30, 2026\].
 
 ## Further reading
