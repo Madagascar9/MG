@@ -18,7 +18,7 @@ if (canvas) {
 // Build an accessible section outline for the longer learning pages.
 const main = document.querySelector('main');
 const headings = [...main.querySelectorAll('h2')];
-if (headings.length > 2) {
+if (headings.length > 2 && !main.querySelector('.page-outline')) {
   const outline = document.createElement('details');
   outline.className = 'page-outline';
   const summary = document.createElement('summary');
