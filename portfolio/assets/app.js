@@ -43,10 +43,10 @@ if (headings.length > 2 && !main.querySelector('.page-outline')) {
 const paletteChoice = document.querySelector('#palette-choice');
 if (paletteChoice) {
   const palettes = {
-    complementary: { colours: ['#346DA4', '#D88C3F'], text: 'Blue and orange: a complementary example. Use a dominant hue and a smaller accent to control emphasis.' },
-    analogous: { colours: ['#334BA0', '#367CA0', '#3A9986'], text: 'Blue-violet, blue and blue-green: neighbouring hues create continuity. Vary value to distinguish information.' },
-    triadic: { colours: ['#B74542', '#DBB748', '#3C65A4'], text: 'Red, yellow and blue: a traditional triadic example. Unequal proportions can keep the palette from competing for attention.' },
-    monochromatic: { colours: ['#193B31', '#3C6655', '#85A694'], text: 'Three green variations: related hues can create unity. A light–dark difference is still needed for readable text.' }
+    complementary: { colours: ['#346DA4', '#D88C3F'], text: 'Blue and orange. Use one as the main hue and the other as an accent.' },
+    analogous: { colours: ['#334BA0', '#367CA0', '#3A9986'], text: 'Blue-violet, blue and blue-green. These neighbouring hues create unity.' },
+    triadic: { colours: ['#B74542', '#DBB748', '#3C65A4'], text: 'Red, yellow and blue. Give one hue more space to establish emphasis.' },
+    monochromatic: { colours: ['#193B31', '#3C6655', '#85A694'], text: 'Variations of green. Use differences in lightness to keep text readable.' }
   };
   function showPalette() {
     const palette = palettes[paletteChoice.value];
